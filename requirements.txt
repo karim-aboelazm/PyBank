@@ -19,7 +19,7 @@ jsonschema==4.22.0       # Data validation for JSON
 # -------------------------------
 # Testing & Development
 # -------------------------------
-pytest==8.2.2            # Unit testing framework
+pytest==9.0.3            # Unit testing framework
 pytest-cov==5.0.0        # Test coverage reports
 
 # -------------------------------
